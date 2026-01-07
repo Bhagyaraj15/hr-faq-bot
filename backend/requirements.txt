@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+google-generativeai
+openpyxl
+python-docx
+scikit-learn
+pandas
+emails
+python-dotenv
+httpx
+gunicorn
