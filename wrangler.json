@@ -1,0 +1,7 @@
+{
+    "name": "privateblok-hr-bot",
+    "compatibility_date": "2026-01-13",
+    "assets": {
+        "directory": "./frontend"
+    }
+}
