@@ -96,8 +96,8 @@
             const hostname = window.location.hostname;
             // If running on Cloudflare Pages or any production domain
             if (hostname !== 'localhost' && hostname !== '127.0.0.1') {
-                // IMPORTANT: Update this with your actual Render.com backend URL after deployment
-                return window.BACKEND_URL || 'https://privateblok-hr-bot.onrender.com/api';
+                // Cloudflare Tunnel URL for backend
+                return 'https://discs-exercise-craps-contamination.trycloudflare.com/api';
             }
             return 'http://127.0.0.1:8000/api';
         };
